@@ -12,7 +12,7 @@ public class NationalDAO {
         ps.setString(1, n.getNationalName());
         ps.executeUpdate();
 
-        System.out.println("✔ Thêm quốc gia!");
+        System.out.println("Thêm quốc gia!");
     }
 
     public void deleteNational(int id) throws Exception {
@@ -23,6 +23,6 @@ public class NationalDAO {
         ps.setInt(1, id);
         ps.executeUpdate();
 
-        System.out.println("✔ Xóa quốc gia!");
+        System.out.println("Xóa quốc gia!");
     }
 }
