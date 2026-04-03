@@ -15,7 +15,7 @@ public class PlayerDAO {
         ps.setInt(4, p.getLevel());
 
         ps.executeUpdate();
-        System.out.println("✔ Thêm player thành công!");
+        System.out.println("Thêm player thành công!");
     }
 
     public void deletePlayer(int id) throws Exception {
@@ -26,7 +26,7 @@ public class PlayerDAO {
         ps.setInt(1, id);
         ps.executeUpdate();
 
-        System.out.println("✔ Xóa player!");
+        System.out.println("Xóa player!");
     }
 
     public void displayAll() throws Exception {
